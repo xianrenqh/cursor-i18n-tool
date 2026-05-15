@@ -253,6 +253,43 @@ function translate(paths) {
         });
     }
 
+    // 4.5 Unicode 转义解码回退：处理源文件中字面 \uXXXX 文本与字典 key（实际 Unicode 字符）的不匹配
+    console.log('  🔍 构建 Unicode 转义解码映射...');
+    // 方向 A：字典 key 含 Unicode 字符 → 源文件可能有字面 \uXXXX
+    const literalToZh = {};
+    for (const [key, val] of Object.entries(safeGlobalDict)) {
+        const escaped = key.replace(/[^\x00-\x7F]/g, ch =>
+            '\\u' + ch.charCodeAt(0).toString(16).padStart(4, '0')
+        );
+        if (escaped !== key) literalToZh[escaped] = val;
+    }
+    // 方向 B：在步骤 3 中未匹配的源文本，尝试将 \uXXXX 解码后查字典
+    const zhToLiteral = {};
+    for (const [key, val] of Object.entries(safeGlobalDict)) {
+        if (/\\u[0-9a-fA-F]{4}/.test(key)) {
+            const decoded = key.replace(/\\u([0-9a-fA-F]{4})/g, (_, h) =>
+                String.fromCharCode(parseInt(h, 16))
+            );
+            zhToLiteral[decoded] = val;
+        }
+    }
+    const fallbackCount = Object.keys(literalToZh).length + Object.keys(zhToLiteral).length;
+    if (fallbackCount > 0) console.log(`    ✅ 构建了 ${fallbackCount} 个 Unicode 转义备用映射`);
+    // 执行方向 A：替换源文件中带引号的字面 \uXXXX 文本
+    let unicodeFixed = 0;
+    for (const [litText, zhVal] of Object.entries(literalToZh)) {
+        const dq = '"' + litText + '"';
+        const sq = "'" + litText + "'";
+        if (jsContent.includes(dq)) {
+            jsContent = jsContent.split(dq).join('"' + zhVal + '"');
+            unicodeFixed++;
+        } else if (jsContent.includes(sq)) {
+            jsContent = jsContent.split(sq).join("'" + zhVal + "'");
+            unicodeFixed++;
+        }
+    }
+    if (unicodeFixed > 0) console.log(`    ✅ 方向A 修复了 ${unicodeFixed} 个 Unicode 转义项`);
+
     process.stdout.write('\n'); // 换行保留最后一句笑话
 
     // 5. 含内嵌引号和特殊Unicode转义的词条

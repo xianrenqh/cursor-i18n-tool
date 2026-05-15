@@ -207,6 +207,48 @@ npm run make-deb
 
 产物输出到 `dist/` 目录。
 
+### ⚠️ Windows 构建问题
+
+如果在 Windows 上运行 `npm run build:win` 时遇到以下错误：
+
+```
+Error! AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:
+  (0, assert_1.default)(!this.bar)
+```
+
+这是 `@yao-pkg/pkg-fetch` 模块的已知问题，通常是由于网络问题或进度条显示冲突导致的。可以尝试以下解决方案：
+
+1. **使用预构建的可执行文件**：`dist/` 目录中已包含预构建的 `cursor-i18n-tool-win-x64.exe`，可直接使用。
+2. **在 WSL (Windows Subsystem for Linux) 中构建**：
+   ```bash
+   # 在 WSL 终端中运行
+   npm run build:win
+   ```
+3. **使用 Docker 构建**：
+   ```bash
+   docker run --rm -v ${PWD}:/app -w /app node:20-alpine npm run build:win
+   ```
+4. **清理 pkg 缓存后重试**：
+   ```bash
+   rm -rf ~/.pkg-cache
+   npm run build:win
+   ```
+
+### 🔧 直接从源码运行（无需构建）
+
+如果不想构建，可以直接使用 Node.js 运行源码：
+
+```bash
+# 安装依赖
+npm install
+
+# 运行工具
+node index.js
+
+# 或使用 npm 脚本
+npm start
+```
+
 ## 🤝 贡献指南
 
 ### 添加新的翻译词条
