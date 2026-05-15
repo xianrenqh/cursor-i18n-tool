@@ -5,9 +5,49 @@
 const fs = require('fs');
 const path = require('path');
 const os = require('os');
+const { execSync } = require('child_process');
 const sudo = require('sudo-prompt');
 
 const PLATFORM = os.platform(); // 'win32' | 'darwin'
+
+/**
+ * 从 Windows 注册表读取 Cursor 安装路径
+ * @returns {string | null} 安装根目录（如 D:\Program Files\cursor）
+ */
+function getCursorPathFromRegistry() {
+    if (PLATFORM !== 'win32') return null;
+
+    const registryKeys = [
+        'HKLM\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
+        'HKCU\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
+        'HKLM\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall',
+    ];
+
+    for (const regKey of registryKeys) {
+        try {
+            const output = execSync(`reg query "${regKey}" /s /f "Cursor"`, {
+                encoding: 'utf8',
+                timeout: 5000,
+                stdio: ['pipe', 'pipe', 'pipe'],
+            });
+
+            // 解析 InstallLocation 或 Inno Setup: App Path
+            const installMatch = output.match(/InstallLocation\s+REG_SZ\s+(.+)/i);
+            const appPathMatch = output.match(/Inno Setup: App Path\s+REG_SZ\s+(.+)/i);
+            const rawPath = (installMatch && installMatch[1].trim()) || (appPathMatch && appPathMatch[1].trim());
+
+            if (rawPath) {
+                // 去除末尾反斜杠
+                const installDir = rawPath.replace(/\\+$/, '');
+                const appDir = path.join(installDir, 'resources', 'app');
+                if (fs.existsSync(appDir)) return appDir;
+            }
+        } catch {
+            // 注册表查询失败，继续下一个
+        }
+    }
+    return null;
+}
 
 /**
  * 探测 Cursor 安装路径，返回 app 目录
@@ -19,10 +59,21 @@ function detectCursorPath() {
     if (PLATFORM === 'win32') {
         const localAppData = process.env.LOCALAPPDATA || path.join(os.homedir(), 'AppData', 'Local');
         const programFiles = process.env.ProgramFiles || 'C:\\Program Files';
+        const programFilesX86 = process.env['ProgramFiles(x86)'] || 'C:\\Program Files (x86)';
         candidates = [
             path.join(localAppData, 'Programs', 'cursor', 'resources', 'app'),
+            path.join(localAppData, 'Programs', 'Cursor', 'resources', 'app'),
             path.join(programFiles, 'cursor', 'resources', 'app'),
+            path.join(programFiles, 'Cursor', 'resources', 'app'),
+            path.join(programFilesX86, 'cursor', 'resources', 'app'),
+            path.join(programFilesX86, 'Cursor', 'resources', 'app'),
         ];
+
+        // 如果常见路径都没找到，尝试从注册表读取
+        const registryPath = getCursorPathFromRegistry();
+        if (registryPath) {
+            candidates.unshift(registryPath);
+        }
     } else if (PLATFORM === 'darwin') {
         candidates = [
             '/Applications/Cursor.app/Contents/Resources/app',
@@ -31,6 +82,9 @@ function detectCursorPath() {
     } else {
         return null;
     }
+
+    // 去重
+    candidates = [...new Set(candidates)];
 
     const appPath = candidates.find(p => fs.existsSync(p));
     if (!appPath) return null;
