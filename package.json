@@ -6,15 +6,20 @@
   "bin": "index.js",
   "scripts": {
     "start": "node index.js",
-    "build": "pkg . --out-path dist --targets node18-win-x64,node18-macos-x64,node18-macos-arm64 --no-bytecode --public-packages \"*\"",
+    "scan": "node scan-and-translate.js",
+    "build": "pkg . --out-path dist --targets node18-win-x64,node18-macos-x64,node18-macos-arm64,node18-linux-x64 --no-bytecode --public-packages \"*\"",
     "build:win": "pkg . --out-path dist --targets node18-win-x64 --no-bytecode --public-packages \"*\"",
-    "build:mac": "pkg . --out-path dist --targets node18-macos-x64,node18-macos-arm64 --no-bytecode --public-packages \"*\""
+    "build:mac": "pkg . --out-path dist --targets node18-macos-x64,node18-macos-arm64 --no-bytecode --public-packages \"*\"",
+    "build:linux": "pkg . --out-path dist --targets node18-linux-x64 --no-bytecode --public-packages \"*\"",
+    "package:deb": "node scripts/deb-packager.js",
+    "make-deb": "npm run build:linux && npm run package:deb"
   },
   "pkg": {
     "targets": [
       "node18-win-x64",
       "node18-macos-x64",
-      "node18-macos-arm64"
+      "node18-macos-arm64",
+      "node18-linux-x64"
     ],
     "outputPath": "dist"
   },
@@ -26,5 +31,6 @@
   "devDependencies": {
     "@yao-pkg/pkg": "^5.15.0"
   },
+  "author": "不辞水",
   "license": "MIT"
 }

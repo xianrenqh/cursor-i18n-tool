@@ -15,6 +15,7 @@
 ## ✨ 功能亮点
 
 - 🚀 **一键汉化** — 运行即翻译，300+ 条 UI 文案全覆盖
+- 🔄 **智能翻译** — 支持自动翻译 API 补充，覆盖 2000+ UI 文本
 - ⏪ **一键还原** — 随时恢复英文原版，干净无残留
 - 🛡️ **安装不损坏** — 自动重算文件校验值，消除「安装已损坏」警告
 - 🍎 **macOS 适配** — 自动处理 Gatekeeper 签名，免手动 `xattr`
@@ -65,6 +66,7 @@
 | Windows x64 | `cursor-i18n-tool-win-x64.exe` | 双击运行即可 |
 | macOS x64 | `cursor-i18n-tool-macos-x64` | Intel 芯片 Mac |
 | macOS ARM | `cursor-i18n-tool-macos-arm64` | M1/M2/M3 芯片 Mac |
+| Linux x64 (deb) | `cursor-i18n-tool_1.0.0_amd64.deb` | Debian/Ubuntu 安装包 |
 
 > 💡 macOS 用户首次运行可能需要：右键 → 打开，或在终端执行 `chmod +x ./cursor-i18n-tool-macos && ./cursor-i18n-tool-macos`
 
@@ -101,15 +103,54 @@ node index.js --action=translate
 node index.js --action=restore
 ```
 
+### 自动翻译补充（混合方案）
+
+除了精准字典翻译外，工具还支持自动翻译 API 补充，覆盖更多 UI 文本：
+
+```bash
+# 扫描 UI 文本并自动翻译
+npm run scan
+
+# 或直接运行
+node scan-and-translate.js
+```
+
+**翻译 API 配置（可选）：**
+
+编辑 `scan-and-translate.js` 中的 `CONFIG` 对象，填入你的 API Key：
+
+```javascript
+const CONFIG = {
+    // 百度翻译 (免费额度：每月 5 万字符)
+    baiduAppId: 'YOUR_APP_ID',
+    baiduSecretKey: 'YOUR_SECRET_KEY',
+    
+    // 有道翻译 (免费额度：每月 100 万字符)
+    youdaoAppKey: 'YOUR_APP_KEY',
+    youdaoSecretKey: 'YOUR_SECRET_KEY',
+    
+    // DeepL (免费额度：每月 50 万字符)
+    deepLApiKey: 'YOUR_API_KEY',
+    
+    // 不填则使用 MyMemory 免费 API (每日 5000 字符)
+};
+```
+
+翻译结果会缓存到 `cache/auto_translations.json`，下次汉化时自动应用。
+
 ## 🏗️ 项目结构
 
 ```
 cursor-i18n-tool/
 ├── index.js              # 入口文件：交互菜单 + 提权逻辑
+├── scan-and-translate.js # UI 文本扫描和自动翻译脚本
 ├── src/
 │   ├── i18n-core.js      # 核心引擎：正则替换 + Hash 修复 + Gatekeeper
 │   ├── dict.js           # 翻译字典：300+ 条 UI 文案映射
+│   ├── translate-api.js  # 自动翻译模块：支持百度/有道/DeepL/MyMemory
 │   └── platform.js       # 平台适配：路径探测 + 权限检测 + 提权
+├── cache/
+│   └── translations.json # 翻译缓存（自动生成）
 ├── package.json
 └── README.md
 ```
@@ -148,7 +189,7 @@ Cursor 启动时会校验核心文件的哈希值，修改后会弹出「安装�
 # 安装打包工具
 npm install
 
-# 构建全平台
+# 构建全平台（Windows、macOS、Linux）
 npm run build
 
 # 仅构建 Windows
@@ -156,6 +197,12 @@ npm run build:win
 
 # 仅构建 macOS
 npm run build:mac
+
+# 仅构建 Linux（需要在 Linux 系统上运行）
+npm run build:linux
+
+# 生成 Linux .deb 包（需在 Linux 环境下运行，依赖 dpkg-deb）
+npm run make-deb
 ```
 
 产物输出到 `dist/` 目录。

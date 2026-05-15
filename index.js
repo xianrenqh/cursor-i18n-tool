@@ -2,12 +2,12 @@
 
 /**
  * Cursor 汉化工具 — 入口文件
- * 
+ *
  * 执行逻辑 (防止 sudo-prompt + inquirer 死锁):
- * 
+ *
  *   1. 解析 process.argv，如果检测到 --action=translate 或 --action=restore
  *      → 直接静默执行对应操作，不启动 inquirer 菜单（提权后的子进程走这条路）
- *   
+ *
  *   2. 否则 → 展示 inquirer 交互菜单让用户选择操作
  *      → 检测是否有写入权限
  *        → 有权限：直接执行
@@ -60,7 +60,6 @@ async function runInteractive() {
     console.log('');
     console.log(chalk.gray('  ┌──────────────────────────────────────┐'));
     console.log(chalk.gray('  │ ') + chalk.red('♥') + chalk.white(' ♠') + chalk.red(' ♦') + chalk.white(' ♣') + chalk.bold.white(' Cursor 一键汉化工具 ') + chalk.white('♣') + chalk.red(' ♦') + chalk.white(' ♠') + chalk.red(' ♥') + chalk.gray('  │'));
-    console.log(chalk.gray('  │') + chalk.green.bold('      周四学习钉钉联系我 v1.0.0       ') + chalk.gray('│'));
     console.log(chalk.gray('  │') + chalk.gray('           作者: 不辞水         ') + chalk.gray('      │'));
     console.log(chalk.gray('  │') + chalk.yellow('     🂡 All in 完美汉化，梭哈！🂡  ') + chalk.gray('     │'));
     console.log(chalk.gray('  └──────────────────────────────────────┘'));

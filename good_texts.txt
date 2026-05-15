@@ -1,0 +1,1806 @@
+﻿A regular expression or string to test the command line against
+A short explanation of the edit being made. Can be the same as the explanation you showed to the user.
+Abort Agent and Restore Query
+Abort Chat
+Abort the operation
+About Cursor
+Accept Cursor Tab Suggestion
+Accept Edits
+Accept Mode Switch
+Accept Partial Edit
+Accept Suggestion
+Accepted State
+Access Forbidden
+Access Key ID
+Action 1
+Action 2
+Actions Palette
+Activate Browser Tab
+Active Connections
+Active Line
+Active workspace references
+Add 100 Queue Items
+Add a custom MCP tool in your user MCP config.
+Add a personal cloud MCP server to make it available to your cloud agents.
+Add background mode to composer modes
+Add Directory to Cursor Chat
+Add Directory to New Cursor Chat
+Add Fake Memory
+Add File to Cursor Chat
+Add File to New Cursor Chat
+Add MCP tools to <project-root>/.cursor/mcp.json in this workspace.
+Add Models
+Add Non-existing File
+Add Path
+Add plan mode to composer modes
+Add review-edits mode to composer modes
+Add skills, MCPs and more
+Add spec mode to composer modes
+Add Symbol to Current Chat...
+Add Symbol to New Chat...
+Add to allowlist
+Add to Chat
+Add to Home
+Add triage mode to composer modes
+Adjust how much detail is shown for tool calls
+Adjust the default behavior of sending a message while Agent is streaming
+Agent decides when to apply
+Agent Edit
+Agent encountered an error
+Agent Exec: Toggle Simulate Temporary Unavailable
+Agent Layout
+Agent Requires Login
+Agent Settings
+Agents can only belong to one group. Moving this agent will remove it from its current group.
+AI-based Terminal Completion Detection.
+Align bottom
+Align horizontal centers
+Align left
+Align right
+Align text bottom
+Align text center
+Align text left
+Align text middle
+Align text right
+Align text top
+Align top
+Align vertical centers
+All Icons Combined
+All projects
+All services
+All team members can access
+Allow Agent to switch modes without asking first, such as Agent to Plan or Agent to Debug. When off, Cursor asks before switching.
+Allow All
+Allow network access
+Allow selected
+Allows the agent to comment on the triggering pull request
+Allows the agent to list and read messages from Microsoft Teams channels
+Allows the agent to list and read messages from public Slack channels
+Allows the agent to open a pull request with its changes
+Allows the agent to request reviewers on a pull request
+Allows the agent to send messages to Microsoft Teams
+Allows the agent to send messages to Slack
+Always applied
+Always Apply
+Always ask
+Always run
+Always Show Error
+An absolute path to the file to edit, or the URI of a untitled, not yet named, file, such as `untitled:Untitled-1.
+An array of locations.
+Analytics Events
+Another item
+Anthropic API Key
+Any member can trigger
+Any project
+Anyone on your team can view this canvas.
+Anyone with the link can access
+Anyrun Setup UI
+API Key
+API Key Rate Limit
+Application User Persistent Storage
+Applies environment setup and secrets for Cursor Cloud runs. Disable to start the agent faster.
+Apply Intelligently
+Apply Manually
+Apply to every chat and cmd-k session
+Apply to Specific Files
+Apply to Specific Files & Folders
+Applying changes locally\u2026
+Approve Pending Shell Tool
+Approve Pending Shell Tool and Allowlist
+Approve this server
+Approve this tool
+Archive
+Archive Prior Chats
+Are you sure you want to close this window?
+Arguments to pass to the command
+Artifact Markdown Renderer
+Ask Cursor questions about your codebase
+Ask Mode
+Ask questions without making changes
+Async Operation
+Attached to Prompt Bar
+Auth Token Expired
+Auth Token Not Found
+Auto-Approve Mode Transitions
+Automated only
+Automatically open http and https links in the Browser Tab
+Automatically run Review when Agent finishes and has made file changes
+Automatically save files in normal composers
+Automatically update plugins when changes are pushed to the repository
+Autorun mode
+Auto-Run Network Access
+Auto-Run On Agent Finish
+AWS Bedrock
+Azure OpenAI
+Back From Automation
+Backdrop Blur
+Backend API
+Background Colors
+Background Composer Artifacts
+Bad API Key
+Bad Model Name
+Bad Request
+Bad User API Key
+Base URL
+Best-of-N (3x)
+Blob byte size loaded on a large or slow LazyReference deserialize cache miss
+Blocked by .cursorignore
+Blocked by Admin
+Blocked by branch rules
+Blocked by globalignore
+Blocked by Hook
+Blocked URL:
+Bookmark This Page
+Bottom
+Branch Name
+Branch Prefix
+Branch Pull Requests
+Browse Files
+Browser Menu
+Browser Navigation
+Browser Tool Calls
+Browser Tools
+Bubble Data Map
+Bugbot Autofix
+Build in Cloud
+Build in Parallel
+Build Locally
+Build Pipeline
+Build Plan
+Build Progress
+Building State
+Bulk Import Chats \u2014 pick directory of exported chats
+Cache Current Chunks
+Can Undo Updates
+Canary
+Cancel Branch Mismatch
+Cancel Edits
+Cancel Request
+Cancel the checkout operation
+Cannot be merged
+Can't connect to server
+Can't use Cursor
+Capture and Send Debugging Data
+Capture Snapshot
+Capture Snapshot (with title)
+Capturing snapshot. The window may briefly freeze.
+Cell ID
+Change the base URL for OpenAI API requests.
+Changes requested
+Changes Sidebar
+Chat history
+Chat Messages
+Chat Too Old
+Check for Updates
+Check for Updates\u2026
+Checking for Updates\u2026
+Checking out branch\u2026
+Checkout & Move to Local
+Checkout Agent Branch
+Checkout Branch
+Checks still running
+Choose a custom emoji reaction
+Choose a folder for your new project
+Choose a tint color
+Choose between light, dark, or high contrast themes
+Choose how much detail Agent tool calls show in the conversation
+Choose the theme used when your system is in dark mode
+Choose the theme used when your system is in light mode
+Choose whether the theme behaves like a light or dark theme
+Choose which theme to use
+Chunk List
+CI/CD Pipeline
+Claude 3.7 Sonnet
+Claude 4 Opus in MAX mode (with gradient)
+Claude 4 Sonnet (regular)
+Claude Image Too Large
+Cleaning up browser views
+Clear Accepted Certificates
+Clear all metadata
+Clear Browsing History
+Clear Cache
+Clear cached entries
+Clear Captured Decisions
+Clear Captured Events
+Clear Conversation History
+Clear Cookies
+Clear Filter
+Clear Generation Cache
+Clear History
+Clear Notification
+Clear Queued Message Focus
+Clear search
+Clear search results
+Clear the conversation and start fresh
+CLI Credentials
+Click Element
+Client ID
+Client Secret
+Close Browser Find
+Close Browser Tab
+Close Chat
+Close Go to Line
+Close Other Chats
+Close overlay
+Close Plan Find
+Close Running Tab?
+Close Settings
+Close Tab
+Close this window?
+Close Window
+Closing Shadow Workspace
+Cloud Agent
+Cloud Agent Environment Required
+Cloud Agent requires code storage
+Cloud Agents are not available when your privacy mode is set to disable data storage. To use Cloud Agents, please update your privacy settings to allow data storage.
+Cloud Agents Not Supported in Privacy Mode (Legacy)
+Cloud Agents require a Git repo
+Cloud Agents require data storage to function.
+Cloud Agents Unavailable
+Cloud Desktop
+Cloud Desktop unavailable
+Cloud MCP Servers
+Cloud MCP servers shared by your team.
+Cmd+K inline edit
+Cmd+K inline edit attached to prompt bar
+Cmd+K: Escape focuses the editor when you have a diff
+Code editor
+Code Font Family
+Code Font Size
+Code owner
+Code quality
+Code Review Preferences
+Code selections
+Codebase, web
+Collapse
+Collapse All Above
+Collapse All Below
+Color Tokens
+Command Denylist
+Command Palette
+Command to start the stdio-based MCP server
+Commands that should always require user approval, even if they match allowlist patterns
+Comment on Pull Request
+Commit & Create PR
+Commit & Push
+Commit Changes
+Commit on Main
+Commit on Main Branch
+Compact Context List with Selections
+Compact Display
+Compact Scrollable List
+Compact Terminal Tool Calls
+Compare Pretty Dialog
+Complete
+Complex
+Composer Ask Question Tool Call Block
+Composer Data Handles
+Composer ID
+Composer Mirror (React + Solid Store)
+Composer Session End Hooks
+Composer Streamer
+Composer Usage Limit Bar
+Composer Virtualization Map
+Compute index
+Condition when the debug visualizer is applicable
+Configuration Errors
+Configuration for MCP (Model Control Protocol) servers
+Configure Ignored Files
+Configure MCP servers for this agent to use as tools
+Configure MCP servers in the dashboard to make them available in Cursor on desktop and in the cloud.
+Configured in the dashboard
+Confirm Action
+Confirmation Checkbox
+Conflicts with base
+Connect
+Connect GitHub/GitLab
+Connect GitHub/GitLab, manage team and user settings, and configure environments
+Connect Slack
+Connect via SSH
+Connect via WSL
+Connect your Notion workspace to search, update, and trigger workflows across tools.
+Connection Failed
+Connection looks slow
+Connection stalled
+Connection: Simulate Connection Drop (transient)
+Connection: Simulate Permanent Disconnect
+Connection: Trigger Reconnect
+Console Messages
+Container platform
+Context Displays
+Continue
+Continue / Submit
+Continue Anyway
+Continue Locally
+Continue running in Cloud?
+Control and configure your Cursor experience
+Control how strongly the tint is applied
+Control how this automation is configured and updated
+Control tokens control how likely the model is to produce no-ops. Will be replaced with auto-selection
+Control which network requests are allowed when commands run in the sandbox. Edit allowed/denied domains in sandbox.json in your workspace.
+Controlled Terminal
+Controls how shell and edit-file tool calls are displayed and grouped in Editor Agent conversations.
+Controls how shell and edit-file tool calls are displayed and grouped in Glass Agent conversations.
+Controls if and when the hover should take focus upon being triggered by this action.
+Controls if deletions in base or one of the inputs should be indicated by a vertical bar.
+Controls the maximum width in pixels of chat content.
+Controls the text size scale (relative to base 12px) of AI chat messages.
+Conversation Corrupted
+Conversation Density
+Conversation Density Preview
+Conversation switch scroll gate is active
+Conversation Too Long
+Coordinate long-horizon tasks with delegated subagents
+Copy Agent Deeplink
+Copy as JSON
+Copy Auth ID
+Copy Base Branch Name
+Copy Branch Name
+Copy Code
+Copy ID
+Copy Image
+Copy link
+Copy Messages
+Copy prompt
+Copy Request ID
+Copy table
+Copy table as CSV
+Copy table as TSV
+Copy to Clipboard
+Copy worktree path
+Could Not Load Cloud MCP Servers
+Could Not Load Commands
+Could Not Load Rules
+Could Not Load Skills
+Could Not Load Subagents
+Could Not Load Workspace MCP Servers
+Count of failed controlled exec operations
+Count of successful controlled exec operations
+Cpp Control Token
+Cpp Report
+Crash Extension Host (SIGKILL)
+Crash Reporting
+Create
+Create a checkpoint commit of your changes, then check out the branch.
+Create a checkpoint commit with your current changes
+Create a cursor rule from the highlighted text
+Create an agent to start working on tasks
+Create Branch & Commit
+Create Branch, Commit & Push
+Create Chat
+Create detailed plans for accomplishing tasks
+Create Draft PR
+Create folder
+Create New Branch
+Create New Tab
+Create one to get started
+Create or select an agent first, then retry this action.
+Create PR
+Create Pull Request
+Create rules to guide Agent behavior
+Create structured plans with implementation steps
+Create your own themes, tweak the vibe, and import your favorites
+Created At
+Created by Cursor
+Creates a new MCP configuration with example servers
+Current Branch
+Current Range
+Cursor Account
+Cursor Auth Debug
+Cursor Big in MAX mode
+Cursor Blame
+Cursor Dark
+Cursor Dark High Contrast
+Cursor File Blame
+Cursor InProductEducation
+Cursor Light
+Cursor periodically removes old worktrees to free disk space. Tune how aggressively cleanup runs.
+Cursor Pro Required
+Cursor Semantic Color System
+Cursor Tab completion
+Cursor Tab UI
+Cursor Tab 琛ュ叏
+Cursor-managed worktrees
+Custom Components
+Custom Error with Buttons
+Custom Error with Utility Buttons
+Custom Message
+Customize Sidebar
+Customize your Cursor experience
+Cycle Instance Selector
+Cycle Mode
+Cycle Model Parameter
+Dark \xB7 High contrast
+Dark Theme
+Data Handle Debugging
+Data Sharing
+Data to use to prefill the issue reporter with.
+Database Status
+Date with time
+Debug and troubleshoot issues
+Debug component
+Debug Messages
+Debug Mode
+Debug Toggles
+Debug Unread in Side Bar
+Default collapsed view when no specific status
+Default State
+Define a new skill for the agent to use
+Define what to do when having multiple results, either `peek`, `gotoAndPeek`, or `goto`
+Delays for all signals besides error and warning at position
+Delete
+Delete automation
+Delete chat
+Delete Cloud-Agent Cache
+Delete Codebase Index?
+Delete Command
+Delete file
+Delete marketplace?
+Delete MCP Server
+Delete Old Chats
+Delete Rule
+Delete Skill
+Delete Subagent
+Delete to Line Start in Terminal
+Delete your current uncommitted changes before switching
+Deployment Name
+Deselect all
+Design Mode
+Determines the markup language of the output.
+Dev Container
+Dev Containers
+Developer Experience
+Developer: Delete Old Chats\u2026
+Developer: New Additional Agents Window
+Developer: open an additional Agents window while running --glass.
+Developer: Open Logs Folder
+Developer: Reset Max Mode Confirmation (model picker)
+Diff Code Render
+Diff Focus
+Diff Source Registry Debug
+Diff with hidden decorations
+Diff with Main Branch
+Direct Messages
+Disable
+Disable Auto-Merge
+Disable Cursor Tab for these languages
+Disable HTTP/1.1 SSE
+Disable HTTP/1.1 SSE for agent chat. This increases resource utilization and latency, but is useful if you're behind a corporate proxy that does not support HTTP/1.1 SSE streaming responses.
+Disable HTTP/2 for all requests, and use HTTP/1.1 instead. This increases resource utilization and latency, but is useful if you're behind a corporate proxy that blocks HTTP/2.
+Disable Inline Diffs
+Disable Privacy Mode
+Disabled Action
+Disabled Actions
+Discard All
+Discard all changes up to this checkpoint?
+Discard changes
+Discard Changes?
+Discard Tracked Only
+Disconnect selected cloud agent stream (debug fuzz)
+Display Explorer Orchestrator Cache
+Display Workspace Metadata
+Disposable Tracking
+Do not use browser
+Don\u2019t Ask Again
+Don't revert
+Don't Save
+Download diagram
+Download diagram as MMD
+Download diagram as PNG
+Download diagram as SVG
+Download file
+Download Git
+Download image
+Download request content
+Download table
+Download table as CSV
+Download table as Markdown
+Download Update
+Download Video
+Downloading Update\u2026
+Draft State
+Drag Element
+Drop shadow
+Dummy Option Alpha
+Dummy Option Beta
+Dummy Option Gamma
+Dummy Quick Input
+Dummy Quick Pick
+Dummy Quick Pick (Multi Select)
+Dummy Quick Pick (Short Description)
+Duration of CachedBlobStore flush operations in milliseconds
+Duration of CachedBlobStore getBlob operations in milliseconds
+Duration of CachedBlobStore setBlob operations in milliseconds
+Duration of controlled exec operations in milliseconds
+Duration of ControlledKvManager getBlob operations in milliseconds
+Duration of ControlledKvManager setBlob operations in milliseconds
+Duration of EncryptedBlobStore getBlob operations in milliseconds
+Duration of EncryptedBlobStore setBlob operations in milliseconds
+Duration of InMemoryBlobStore getBlob operations in milliseconds
+Duration of InMemoryBlobStore setBlob operations in milliseconds
+Duration of RetryBlobStore flush operations in milliseconds
+Duration of RetryBlobStore getBlob operations in milliseconds
+Duration of RetryBlobStore setBlob operations in milliseconds
+Duration of RetryBlobStore setBlobLocallyOnly operations in milliseconds
+Duration of stream stalls in milliseconds
+Duration of WritethroughBlobStore flush operations in milliseconds
+Duration of WritethroughBlobStore getBlob operations in milliseconds
+Duration of WritethroughBlobStore setBlob operations in milliseconds
+Edit & Reapply
+Edit Details
+Edit Nearest User Message
+Edit Queued Message
+Edit Selection
+Edit Team Defaults
+Editing queued message
+Editor
+Editor Mode
+Editor Options
+Embedding Model
+Empty Plan State
+Enable
+Enable & Reload
+Enable Action
+Enable Auto Refresh
+Enable auto-keep
+Enable Auto-Merge
+Enable Cmd+P / Ctrl+P shortcut for file picker in Composer
+Enable Data Handle Debugging
+Enable Disposable Tracking
+Enable experimental multi diff editor.
+Enable hover-expanded state for the Cloud Agents sidebar. When disabled, the sidebar will not expand on hover and will be completely hidden when collapsed.
+Enable leak detection console output
+Enable logging of extension host RPC messages to JSON files viewable in Perfetto. Requires restart.
+Enable on-demand usage to go beyond your plan's included usage. Requires a paid plan.
+Enable partial accepts for Cursor Tab, using the editor.action.inlineSuggest.acceptNextWord keybinding
+Enable performance protection for inline diffs. When enabled, inline diff decorations will be suppressed if there are too many changes to prevent editor unresponsiveness.
+Enable Run Everything
+Enable Run Everything?
+Enable Solid Dev Tools
+Enable Storage
+Enable usage-based pricing
+Enable usage-based pricing for premium models
+Enter Full Screen
+Environment File Not Synced
+Environment File Outdated
+Environment override
+Environment variables to set for the server process
+Error Simulation
+Error w/ Buttons
+Everything Search
+Example Extension
+Example migration
+Example Tree View
+Execute JavaScript
+Execute the Contents of the Input Box
+Execute VSCode Action
+Exit Full Screen
+Exit fullscreen
+Expand
+Expand All Above
+Expand All Below
+Expanding Textarea
+Explore subagent model
+Export Chat
+Export Chat (Developer)
+Export Current Chat
+Export First
+Export Transcript
+Extension Security
+External File Protection
+Extra Buttons
+Failed
+Failed to enqueue follow-up
+Failed to push branch
+Failed to retry Cloud Agent
+Failed to Send Prompt to Agent
+Failed to Stage File
+Failed to Stage Files
+Failed to start Cloud Agent
+Failed to switch to Cloud Agent
+Failed to Unstage File
+Failed to Unstage Files
+Failed to update privacy settings
+Favorites, Recents
+Feature request
+Fetch marketplace plugins from the GitHub repository
+File Checked In Status
+File Not Found
+File reading blocked by hook
+Files & Folders
+Files changed outside of conversations
+Files Edited
+Files in workspace
+Fill container
+Fill Form
+Find and Replace
+Find in Browser Page
+Find in Changes
+Find in File
+Find in Output
+Find in Plan
+Find in Terminal
+Find Next in Browser Page
+Find Next in Plan
+Find Previous in Browser Page
+Find Previous in Plan
+Find with Agent
+First choice
+First test option
+First token
+Fit contents
+Fix All
+Fix All in Cursor
+Fix in Agent
+Fix with Agent
+Focus Adjacent Tile
+Focus Browser Location Bar
+Focus Chat Input
+Focus in Code Editor
+Focus in Terminal
+Focus Next Queued Message
+Focus on Agent chats
+Focus on files
+Focus Options
+Focus Previous Queued Message
+Fold the content in the editor
+Fold Unchanged
+Follow System Color Scheme
+Follow-Up Prompt Suggestions
+Font size for code editors and diffs
+Font size for the Cursor user interface
+Font Smoothing
+Force the display of view zones in the editor
+Force View Zones
+Fork Chat
+Fork this chat and submit the current prompt
+Forward
+Forwarded Ports
+Fourth item
+Free User Rate Limit
+Free User Usage Limit
+From plugins installed in Cursor
+Frontend App
+Frontend QA
+Full Local
+Fuzzy Match
+Fuzzy search
+GC Agent KV Blobs
+Gemini 2.5 Flash
+Gemini 2.5 Pro
+General-purpose language
+Generate Remote SSH Connection Report
+Generated Memory
+Generating (with action)
+Generating an authorization header requires admin privileges. Please contact a team admin to generate the webhook authorization header for you.
+Generating response
+Generation UUID
+Generic Rate Limit
+Generic Secret
+Get Active File Tab URI
+Get Editor Layout
+Get Unrepeated File Names
+Git Not Initialized
+Git Required
+GitHub / GitLab
+GitHub App No Access
+GitHub Auth Notification
+GitHub Multiple Owners
+GitHub No Credentials
+GitHub Token
+GitHub User No Access
+Give Feedback
+Glass Commands
+Glass Editor Panel
+Glass Image Preview: Reset Zoom
+Glass Image Preview: Zoom In
+Glass Image Preview: Zoom Out
+Glass: Debug nav entries in Files
+Glob patterns for files where Cursor Tab will not suggest
+Global list of files to always ignore in Cursor features, across all workspaces. Uses glob patterns. These patterns have the same effect as adding them to a .cursorignore file in every workspace.
+Global storage across entire application
+Go Back
+Go Back in Files
+Go Forward
+Go Forward in Files
+Go to Definition
+Go to File
+Go to Line
+Go to locations from a position in a file
+Go to Next Change
+Go to Next Diff File
+Go to Previous Change
+Go to Previous Diff File
+Go to Settings
+Google API Key
+Got it
+GPT-3.5 Turbo
+GPT-4 in MAX mode (gradient + badge)
+GPT-4V Rate Limit
+Great for individual developers
+Grep Search
+Group by
+Group by Environment
+Group by Repository
+Group by Status
+Group by Updated
+Group by Workspace
+Group Messages
+Handle Dialog (Accept)
+Handle Dialog (Dismiss)
+Hard Reload Browser Tab
+Header Menu
+Hello World
+Help Improve Cursor
+Help improve Cursor for everyone
+Hidden States
+Hide Apps Panel
+Hide Decorations
+Hide Deletion Zones
+Hide Email Address
+Hide Panel
+Hide Sidebar
+Hide Status Bar
+Hide Terminal
+High Contrast
+High Contrast Theme
+High Priority
+Highlight Selected Composer
+Highlight Terminal Container
+Highlighted (navigation)
+Highlighted line
+Hold to Talk
+Hover decoration
+Hover Element
+How did the agent do?
+HTTP headers
+HTTP 鍏煎妯″紡
+Human readable message that shows when locations is empty.
+Human readable title for the diff editor
+Hybrid approach
+I am fine with Cursor learning from my code!
+I do not want to enable data sharing.
+Icon Colors
+Icon Gallery
+Icon Picker
+IDE Layout
+Idle (not started)
+If non-zero, all user-specified sizes, e.g. in \\rule{500em}{500em}, will be capped to maxSize ems. Otherwise, elements and spaces can be arbitrarily large
+If you enable Privacy Mode, none of your questions or code will ever be stored by us or any third-party.
+Ignore
+Ignore branch difference
+Ignored Files
+Implementation Preferences
+Import Chat
+Import from GitHub/GitLab
+Import theme from file
+Import VS Code Configuration
+Import without extensions
+In Progress
+Include Archived
+Include commits with files results
+Incorrect Branch
+Incorrect Repository
+Index Link \u23CE
+Infinite Progress
+Info Ring
+Inherit from parent
+Initialize a git repository to create worktrees.
+Inject cursor-socket failure
+Inline Diff Service Debug
+Inner shadow
+Input 1
+Input 2
+Insert Selection into Glass Composer
+Insert Snippet
+Install a plugin from the marketplace
+Install 'code'
+Install 'cursor'
+Install Update\u2026
+Installing Update\u2026
+Instruction following
+Interactive Editor
+Interactive Markdown
+Interactive resource Uri
+Interval in hours for periodic worktree cleanup. Default is 6 hours.
+Invalid Auth ID
+Investigate Error in Chat
+Item 1
+Item 1 description
+Item 2
+Item 2 description
+Item 3
+Item 3 description
+Item One
+Item Three
+Item Two
+JavaScript UI library
+Jump to Next File
+Jump to Next User Message
+Jump to Previous File
+Jump to Previous User Message
+Keep All
+Keybinding Diagnosis
+Kill Remote SSH Server and Reload Window
+Kill Terminal
+Last 30 Days
+Last 7 Days
+Last item
+Layer Blur
+Leak Detection
+Learn More
+Learn More...
+Left-hand side resource of the diff editor
+Let Cursor see logs and view your app with Playwright MCP
+Light \xB7 High contrast
+Light Theme
+Likely Cmd+K edit (hideDeletionViewZones=true)
+Limit Reached
+Limit the number of macro expansions to the specified number, to prevent e.g. infinite macro loops. If set to Infinity, the macro expander will try to fully expand as in LaTeX.
+Lines of Code
+Link Privacy
+List of action IDs to always show in the editor title bar. These actions will be pinned and visible regardless of the default visibility settings.
+List of resources to open in the changes editor
+List of tool names that are enabled for this server. If not specified, all tools are enabled by default.
+List Tabs
+Llama 3.2 3B
+Loading
+Loading - Click
+Loading - Navigate
+Loading Checks
+Loading cloud agent data...
+Loading Cloud Agents settings...
+Loading Indicators
+Loading local automations...
+Loading PR
+Loading State
+Local Automations
+Local Only
+Log In
+Log out?
+Login to Cursor
+Long Content
+Long Content w/ Buttons
+Long finetuned model name
+Make escape focus editor instead of closing the prompt bar
+Makes \\color behave like LaTeX's 2-argument \\textcolor, instead of LaTeX's one-argument \\color mode change.
+Manage Billing
+Manage Dynamic Configs
+Manage Experiment Overrides
+Manage Feature Flags
+Manage Settings
+Manage Themes
+Manage with code
+Manual review required
+Many Buttons
+Map of bubble IDs to their associated data
+Mark as Fixed
+Mark as Read
+Mark as Ready
+Mark as Unread
+Mark ready for review
+Markdown Editor
+Markdown Plan Editor
+Marketplace Access
+Match case
+Match the active theme to your OS dark/light setting
+Match whole word
+MAX Mode
+Max Tokens
+Max total size (GB)
+Max worktrees
+Maximize
+Maximize Chat
+Maximum number of Cursor-managed worktrees to retain across all workspaces. Older worktrees are removed first.
+Maximum number of worktrees to keep per workspace. Default is 20 worktrees.
+Maximum power and flexibility
+Maximum total size in GB across all Cursor-managed worktrees. Set to 0 to disable the size limit.
+Maximum total size in GB for the Cursor worktrees directory across all workspaces. Set to 0 to disable this limit.
+MCP App
+MCP Notification
+MCP Servers
+MCP 宸ュ叿淇濇姢
+Measured row height drift is large
+Meet the new Agents Window
+Mention Demo
+Merge blocked: changes requested
+Merge blocked: conflicts with base
+Merge blocked: required status checks are failing
+Merge blocked: required status checks are still running
+Merge blocked: review required
+Merge commit
+Merge Editor
+Merge manually
+Merge Method
+Merge status is being calculated...
+Merge status is being determined...
+Merge status pending
+Merge status unavailable
+Merging is blocked by branch protection rules
+Mermaid Diagram
+Mermaid Diagrams
+Microsoft Entra ID
+Microsoft Teams
+Migrate all max models to the new max mode
+Migrate auto-approved mode transitions allowlist to a global toggle
+Migrate codeBlockDisplayPreference from expanded to collapsed (compact mode as default)
+Migrate legacy isWebSearchToolEnabled and isWebSearchToolEnabled2 to isWebSearchToolEnabled3
+Migrate MCP 宸ュ叿淇濇姢 setting to Playwright Protection
+Migrated User Rules
+Minimize
+Mistral Large
+Mixed Message Types
+Mock Cursor Prediction
+Mode Control - Debug (control variant)
+Mode Control - Plan (control variant)
+Mode Nudge - Debug (nudge variant)
+Mode Nudge - Plan (nudge variant)
+Model Blocked
+Model Name Display
+Model Picker (React) - Parameterized Models
+Model Status
+Model to use for subagent tasks
+Monaco atlas info uniform buffer
+Monaco atlas sampler
+Monaco atlas texture
+Monaco bind group
+Monaco canvas texture view
+Monaco command encoder
+Monaco full file cell buffer
+Monaco glyph storage buffer
+Monaco rectangle renderer bind group
+Monaco rectangle renderer command encoder
+Monaco rectangle renderer render pass
+Monaco rectangle renderer render pipeline
+Monaco rectangle renderer scroll offset buffer
+Monaco rectangle renderer shader module
+Monaco rectangle renderer shape buffer
+Monaco rectangle renderer uniform buffer
+Monaco rectangle renderer vertex buffer
+Monaco render pass
+Monaco render pipeline
+Monaco scroll offset buffer
+Monaco shader module
+Monaco uniform buffer
+Monaco vertex buffer
+Monthly Limit
+More actions
+More Info
+More Options
+More power for demanding projects
+Most Used
+Mounted top while away from bottom
+Move cursor to a logical position in the view
+Move into New Window
+Move this agent to the Cloud to run longer without your computer open.
+Move to Cloud so the agent can keep running even if you disconnect.
+Move to Cloud to keep running longer without your computer open.
+Move to Local
+Move Word Left in Terminal
+Move Word Right in Terminal
+Multi Cursor Edit
+Multi Message
+Multiple Actions
+Multiple Messages
+Multiple Notifications
+Multitask Mode
+My Task
+Name of the debug visualizer
+Name shown in the theme picker
+Native Accept/Reject
+Navigate Back
+Navigate to URL
+Navigation Error
+Nearby definitions
+Needs Attention
+Nested Split Panes
+Network Access Notification
+Network Requests
+Never Show (Secondary)
+Never Show Again
+New Agent
+New Agent (preserve editor panel)
+New Agent with Context
+New Agent with Model
+New Agent with Query
+New Agents Window (Glass)
+New Browser
+New Browser Tab
+New Chat
+New File
+New MCP Configuration
+New Output View
+New Tab
+New Tab Menu
+New Terminal
+New Text Lines
+New worktree
+Next Agent
+Next Chat (Direct)
+Next image
+Next Tab
+No Active Agent Conversation
+No agents yet
+No branches
+No Git Remote
+No lifecycle service
+No local automations yet
+No MCP servers
+No MCP Tools
+No model details (should show placeholder)
+No reaction on completion
+No Rules Yet
+No Team MCP Servers
+No themes importable from editor window
+No User MCP Servers
+No User MCP Tools
+No VNC endpoint is available for this session.
+No workspace
+Normal - Selected
+Normal - Unselected
+Normal Display
+Not Found
+Not High Enough Permissions
+Not in Cursor Enterprise team
+Not Logged In
+Not logged into Cursor Enterprise
+Notebook controller Id
+Notebook editor title
+Now Enabled
+Number of bidirectional stream stalls detected
+Number of CachedBlobStore getBlob operations by cache result type
+Number of large or slow LazyReference cache misses that require loading and deserializing a blob
+Number of streams that experienced at least one stall
+OAuth 2.0 Client ID
+OAuth 2.0 Client Secret (optional)
+OAuth 2.0 scopes to request (optional, auto-fetched from server if not provided)
+On-Demand Spending
+On-demand spending is currently disabled
+On-Demand Usage
+Only Archived
+Only teammates who connected Slack in Cursor can trigger
+Only teammates who connected Teams in Cursor can trigger
+Only Unread
+Open a browser for web interactions
+Open a new In-Editor Find Widget.
+Open a new search editor. Arguments passed can include variables like ${relativeFileDirname}.
+Open Agent
+Open Agent by ID
+Open Agents Window on startup
+Open Apps Panel
+Open as Editor
+Open as Pane
+Open Automations
+Open Branch Selector
+Open Browser Tab
+Open Build Menu
+Open Canvas Tab
+Open Changes Menu
+Open chat as editor tabs
+Open Composer Settings
+Open Datadog Logs
+Open Debug Directory
+Open debug logs
+Open Developer Tools for Extension Host
+Open Dialog
+Open Diff Menu
+Open Documentation
+Open Editor Panel Header Menu
+Open Editor Window
+Open environment.json
+Open Existing
+Open File (Right Pane)
+Open Files
+Open from new branch
+Open from this branch
+Open Gallery
+Open in Datadog
+Open in Editor
+Open in Editor Window
+Open in New Tab
+Open in New Window
+Open in Prompt Quality
+Open in Web
+Open Instance Selector
+Open Issues
+Open Least Recent Agents
+Open Marketplace
+Open MCP Settings
+Open new window in worktree
+Open or Focus Agents Window (Glass)
+Open or focus the Agents window, then start a new agent with the Cloud environment preselected.
+Open or focus the editor (IDE) window from the Agents window.
+Open Plan
+Open Prompt Quality
+Open Pull Request
+Open Recent Agents
+Open Request Logs
+Open Rule
+Open Settings
+Open Source Control
+Open SSH Config
+Open SSH Configuration File
+Open subagent preview in agents tray
+Open terminal in worktree
+Open the issue reporter and optionally prefill part of the form.
+Open URL in Glass Browser (internal)
+Open Usage Based Pricing
+Open Virtual Machine
+Open Web Links in Browser
+Open Workspace
+OpenAI API Key
+OpenAI Error
+OpenAI Rate Limit
+Opening background composer in external window...
+Opens a list of resources in the changes editor to compare their contents.
+Opens an new window depending on the newWindow argument.
+Opens or focuses the Glass window, then runs switch-to-model there.
+Opens or focuses the Glass window, then selects Multitask mode there.
+Opens the provided resource in the editor.
+Opens the provided resources in the diff editor to compare their contents.
+Operation Complete
+Option 1
+Option 2
+Option 3
+Optional folder for RPC trace files. Defaults to logs/exthost.
+Optional HTTP headers to include with every request to the server
+Optional override for GitHub / GitLab-triggered runs.
+Options
+Original Text Lines
+Other Agents
+Outdated Client
+Outline Model Playground
+Override OpenAI Base URL
+Override the Cursor user interface typeface
+Override the font for code editors and diffs
+Page isn't working
+Partially mask your email address in the Cursor user interface
+Past Chats
+Pasted Link
+Path to .env file to load environment variables from (supports variable resolution like ${workspaceFolder}/.env)
+Path to a custom sound file (mp3, wav, ogg) to play when Agent finishes responding. Leave empty to use the default sound.
+Pause Indexing
+Payment failed
+Peek locations from a position in a file
+Pending - Click (awaiting approval)
+Pending - Navigate (awaiting approval)
+Pending import decoration
+Pending Range
+Pending State
+Performance & safety focused
+Permanently discard your current changes before switching branches
+Persist Instant Grep setting
+Personal Usage
+Personal usage for your primary enterprise team.
+Pin / Unpin Agent
+Plan & Usage
+Plan and design before coding
+Plan Build Message
+Plan ending soon
+Plan generated and awaiting user decision
+Plan has been accepted by the user
+Plan has been rejected by the user
+Plan is being executed (running state)
+Plan it out
+Plan Mode
+Plan New Idea
+Plan, search, make edits, run commands
+Play a sound when a chat response is completed
+Please update your payment method to keep using Cursor.
+Plugin MCP Servers
+Plugin Repository
+Plugin Settings
+Plugin Tray Cancel
+Plugin Tray Primary Action
+Plugins give your agents important context
+Pod connection details are not available.
+Pod ready
+Pod requested
+Potential issue detected (FAKE DEV MODE)
+Powered by Sentry
+PR 缃插悕
+Prefix for new branches created by Agent (e.g., cursor/, username/)
+Preparing request
+Press Key
+Press Key Combo
+Pretty Dialog
+Pretty Dialog (Glass)
+Preview
+Previous
+Previous Agent
+Previous Chat (Direct)
+Previous image
+Previous Tab
+Primary Action
+Print Background Composer
+Print CmdK Debug Info
+Print Composer Debug Info
+Print Inline Diffs
+Privacy Mode (Legacy)
+Privacy Mode Enabled
+Pro User Only
+Pro User Rate Limit
+Pro User Usage Limit
+Proceed anyway (changes might not apply correctly)
+Process Explorer
+Processes stopped
+Processing Primary
+Processing tool calls
+Production Server
+Progress Bar
+Progress w/ Buttons
+Progressive JavaScript framework
+Project Preferences
+Prompt w/ Never Show
+Protected Configuration
+Push branch to remote
+Push local branch to remote
+Quick access
+Quick Decision
+Quick Preference
+Quick Question
+Quit Cursor?
+Radio Button Options
+Rate Limited
+Rate Limited (Changeable)
+React Portal Demo
+React with checkmark on completion
+Reactive Storage Devtool
+Read Microsoft Teams Channels
+Read Public Slack Channels
+Rebase merge
+Rebuild Container
+Received prewarmed pod
+Recent agents switcher
+Recent commits
+Recent commits - Select Commits
+Recent commits - Select Repositories
+Recommended to ensure correct base for changes
+Redo Lexical
+Reduce max chat tabs
+Reduce Transparency
+Refresh
+Refresh All
+Refresh Changes
+Refresh Selected
+Refresh Status
+Register Close Tooltip
+Registers a new title variable
+Regular Context List
+Reinstall Remote SSH Server and Reload Window
+Reject All Edits
+Reject Partial Edit
+Rejected State
+Reload
+Reload Window
+Remember Preference
+Remote Host
+Remove
+Remove Favorite
+Remove from History
+Remove from Tileset
+Remove local plugin
+Remove Marketplace
+Remove marketplace?
+Remove model
+Remove Queued Message
+Remove review mode from composer modes
+Removes an entry with the given path from the recently opened list.
+Rename bookmark
+Rename Chat
+Rename folder
+Rename manual mode to review mode for review-edits
+Rename review mode to careful for review-edits
+Render display math flush left.
+Render display math in leqno style (left-justified tags).
+Render math in display mode, which puts the math in display style (so \\int and \\sum are large, for example), and centers the math on the page on its own line.
+Render View Zone
+Rendered row height differs from virtualizer size
+Rendered rows overlap in the DOM
+Reopen Last Closed Tab
+Reorder composer modes to: agent, plan, background, chat
+Replace
+Replace Agent
+Replace all
+Replace all in file
+Replace Chat
+Replace current chat?
+Replace translucent surfaces with opaque backgrounds
+Repo Not Initialized
+Report AI action
+Report Bad
+Report Bug
+Report Good
+Report Issue
+Report with Comment
+Reproduction Steps
+Request an agent to review your code
+Request received
+Request Reviewers
+Research codebase
+Reset auto format on agent finish override
+Reset Chat Mode to Default
+Reset Composer Modes
+Reset In-App Ad Views
+Reset Position
+Reset to default
+Reset viewport
+Reset Zoom
+Reset zoom and pan
+Reset zoom to 100%
+Resize (Mobile)
+Resize All Heights
+Resize canvas list
+Resize changes sidebar
+Resize sidebar
+Resize terminal tree
+Resize Window
+Resolve Merge Conflicts
+Resolve Workspace Path For Inline Code
+Resource Exhausted
+Restart Extension Hosts
+Restart to Update
+Restore
+Restore default parameters
+Result Diff
+Retry cloud agent request
+Reveal in File Explorer
+Reveal the given line at the given logical position
+Review Changes
+Review Control Location
+Review Plan
+Review required
+Right-hand side resource of the diff editor
+Root workspace
+Run and coordinate multiple tasks in parallel
+Run in Background
+Run in Cloud
+Run On
+Run recurring agent tasks locally on this machine. Each automation can target a specific model.
+Run Task
+Run tasks in parallel
+Running
+Running Capabilities
+Runs in a local web-worker extension host inside this renderer process.
+Runs in a separate local OS process for extension-host work.
+Runs in the remote extension host for this workspace.
+Runtime Diagnostics
+Save Automation
+Save changes not supported yet
+Save changes to a stash and restore them later
+Save Error
+Save File
+Save Image As...
+Save to Workspace
+Save your changes and restore them later
+Save your changes to a stash and restore them later
+Saving changes to existing multi-root workspaces is not supported yet.
+Score Commit for AI Content
+Screenshot Element
+Scroll Agent Panel Down
+Scroll Agent Panel Up
+Scroll Down
+Scroll editor in the given direction
+Scroll to bottom
+Scroll Up
+Scrollable AI Input Box
+Scrollable Context List
+Scrollable Div
+Scrollable Div Stable Scroll Example
+Search
+Search Agents
+Search Cursor Settings
+Search Extensions
+Search files
+Search in Files
+Search Page
+Searching files
+Second choice
+Second item
+Second test option
+Secondary w icon
+Secret Access Key
+Select all
+Select Backend
+Select Composer
+Select Custom Chime Sound
+Select Environment
+Select error type...
+Select Model
+Select Multiple
+Select Option
+Select to End
+Select who can see and use plugins from this team marketplace
+Select Workspace
+Select your preferred embedding model. Delete your index and reload to use it.
+Selection Mode
+Semantic Highlight
+Semantic Search Highlight
+Send invite
+Send Queued Message Now
+Send to Chat
+Send to Microsoft Teams
+Send to Slack
+Server Status
+Server URL
+Servers available in this workspace.
+Servers available to cloud agents.
+Set a fixed amount or make it unlimited.
+Set up usage billing for premium models
+Setup to run inside a newly created worktree (generic fallback). Either an array of shell commands or a path to a script file relative to this JSON file.
+SF Compact Display
+SF Compact Rounded
+SF Compact Text
+SF Pro
+SF Pro Display
+SF Pro Rounded
+SF Pro Text
+Shadow Colors
+Shadows Into Light
+Share Chat
+Share Data
+Share model feedback
+Share Transcript
+Shared Library
+Show a view zone when the preview box is clipped
+Show all models\u2026
+Show BG Composer Status
+Show Changes
+Show Chat
+Show Chat History
+Show chats as editor tabs inside the chat area instead of the legacy stacked view
+Show Composer Skeleton
+Show conversation
+Show Dummy Quick Input
+Show Dummy Quick Pick
+Show Dummy Quick Pick (With Long Description)
+Show Dummy Quick Pick (With Multi Select)
+Show Dummy Quick Pick (With Short Description)
+Show FPS Meter
+Show History
+Show inline diff review controls in top level breadcrumbs or floating island
+Show Leaked Disposables
+Show Machine Label
+Show markdown hover participant actions
+Show Notification Progress Demo
+Show notification toasts in the same location as the chat
+Show Options
+Show Output
+Show Output Channel
+Show Panel
+Show Running Extensions
+Show Sidebar
+Show Status Bar
+Show status bar at the bottom of the window
+Show Terminal
+Show terminal commands in compact view by default
+Show title bar in agent layout
+Show view zone when preview box is clipped
+Show warning-level in-app notifications in Glass mode. Errors and informational notifications are always shown.
+Show warning-level in-app toasts
+Shut down
+Sign In
+Sign in to get started with Cursor's AI features
+Sign in to load cloud user and team MCP servers from the dashboard and manage which servers are enabled for cloud agents.
+Sign In to View Cloud MCP Servers
+Sign Up
+Simple Code Render
+Simple Confirmation
+Simulate Apply Error
+Simulate Apply Hanging
+Simulate BG Follow Up Error
+Simulate Cloud Migration Error
+Simulate Diff Review Error
+Simulate New User
+Simulate Server Error
+Simulate Slow Request Building
+Simulate Start BG Composer Error
+Simulate Timeout Error Once
+Simulate ToolFormer Error
+Skip Mode Switch
+Skip Pending Shell Tool
+Skip this parameter
+Slack Token
+Slim Code Render
+Slim Diff Render
+Smart Allowlist
+Solid Dev Tools
+SolidJS rendered items
+Something is off
+Source Action...
+Special conversation mode for project-level discussions
+Speculative full-file edit
+Split Tile Horizontally
+Split Tile Vertically
+Squash & Merge
+Squash merge
+SSH Connect Dialog Back
+Start a new agent with the current prompt
+Start Extension Host CPU Profiler
+Start Extension Host Heap Allocation Profiler
+Start Extension Host RPC Profiler
+Start New Chat
+Start New Chat?
+Start New Thread With Summary
+Start Remote Server CPU Profiler
+Start Request
+Starting processes...
+Stash + Overwrite
+Stash changes
+Stashing changes...
+Static OAuth client credentials for this server (optional)
+Status checks failing
+Status Indicator
+Still running locally?
+Stop Bisect
+Stop Extension Hosts
+Stopped
+Stopping processes...
+Storage Service
+Streaming text
+Stroke Colors
+Styled Messages
+Submission blocked by hook
+Submit from a previous message?
+Success
+Suggest a follow-up after each turn; Tab to insert
+Suggest a follow-up for the Agent
+Suggested name of the server, alphanumeric and hyphen only
+Summarize the conversation
+Switch between local changes and PRs
+Switch Privacy Mode?
+Switch Tab
+Switch Theme
+Switch to Agents Window (Glass)
+Switch to Auto
+Switch to Cursor Dark
+Switch to Cursor High Contrast
+Switch to Cursor Light
+Switch to Model Slug
+Switch to Model Slug In Glass
+Symbol Tree
+System Theme
+Systematically diagnose and fix bugs using runtime traces
+Tail row is not mounted
+Take Screenshot
+Target environment: cloud
+Target environment: local
+Task definition file
+Task Tool Call Block
+Task/Subagent Tool Call Bubble
+Team Access
+Team admins can configure shared MCP servers in the dashboard.
+Team MCP Servers
+Temporarily save uncommitted work, then check out the cloud agent branch.
+Terminal
+Terminal Build Logs Debugging
+Terminal Streaming Demo
+Terminal Tool Call Block
+Tertiary small w icon
+Test 1
+Test 2
+Test 3
+Test Database
+Test Model
+Test Progress
+Test Runner
+Testing Changelog Component
+Testing Update Button
+Text Colors
+Text size scale for the markdown plan editor. `default` matches Agent chat text size (`cursor.composer.textSizeScale`). Other values fix the scale (0.85\u20131.3).
+The agent's machine may not be running. Send a message to restart.
+The best way to code with AI
+The cell index
+The cell range
+The cell range options
+The code change to apply to the file.
+The command to run to run the tests. This should be a command that can be run from the command-line, from the root of the workspace.
+The context key to use for the value of the variable
+The current value cannot be preserved and the field will be empty.
+The directory that should be matched against.
+The document uri
+The editor view type or language ID if known
+The Explore subagent is used to do initial research for the main agent
+The extension id to preselect.
+The git worktree for this agent is no longer on disk.
+The kernel info
+The language for the cell
+The language that should be matched against.
+The name of the variable to register
+The number of lines vertically from the anchor in the buffer to start matching against
+The number of rows to match against, this should be as small as possible for performance reasons
+The orientation of the root group in the layout. 0 for horizontal, 1 for vertical.
+The position at which to start
+The schema to use for this file
+The target cell language
+The testing framework used by the language in the directory.
+The text document in which to start
+Theme Name
+Third choice
+Third test option
+This action enables IDE debug log upload which contains information about IDE behavior itself and is required for bug investigations
+This file is outside your workspace folder and is protected by 澶栭儴鏂囦欢淇濇姢.
+This file matches a pattern in .cursorignore and cannot be accessed by the agent.
+This file matches a pattern in your global ignore settings and cannot be accessed by the agent.
+This is a fake bug generated for frontend development. The agent_review_fake_dev feature flag is enabled.
+This is a protected configuration file (e.g., .vscode/, .git/, .cursor/) that always requires approval.
+This is a test MCP notification for development
+This marketplace and its access settings will be removed. The repository won't be affected.
+This marketplace and its access settings will be removed. The source repository won't be affected.
+This pull request cannot be merged
+This site can&#39;t be reached
+This tab is only available for cloud agents.
+This will clear the browser cache.
+This will quit Cursor and close all windows. Are you sure you want to quit?
+This will remove all browsing history entries.
+This will remove all cookies. You may be signed out of websites.
+This will remove all manually accepted certificates.
+This will remove the custom theme from your saved themes.
+Thumbs Down
+Thumbs Up
+Time spent deserializing a blob on a large or slow LazyReference cache miss
+Title Bar
+Toggle Chat Pane
+Toggle Composer Location
+Toggle Cursor Dev Tools
+Toggle Design Mode
+Toggle Developer Tools
+Toggle Drafts Tray
+Toggle Expand Agent
+Toggle Expansion of File
+Toggle File Tree
+Toggle Full Screen
+Toggle Local / GitHub
+Toggle Selection of File
+Tool Call
+Tool Call Density
+Tool Call ID
+Tool executing
+Tool streaming
+Total number of streams monitored
+Trigger a code action
+Trigger popup
+Trust the input, enabling all HTML features such as \\url.
+Try Again
+Turn Off Anthropic Key
+Turn Off Google Key
+Turn on strict / LaTeX faithfulness mode, which throws an error if the input uses features that are not supported by LaTeX.
+Type Safety
+Type Text
+Typed superset of JavaScript
+TypeScript-based framework
+UI Font Family
+UI Font Size
+Uncommitted Changes
+Undo & Apply
+Undo All
+Undo Apply
+Undo Edits
+Undo Lexical
+Unfold the content in the editor
+Uninstall an installed plugin
+UNIX (macOS/Linux) specific setup. Either an array of shell commands or a path to a script file relative to this JSON file. Takes precedence over setup-worktree on UNIX.
+Unknown diff source
+Unknown model (fallback formatting)
+Unlock 3x more usage on Agent & more
+Unread, Archived
+Unspecified Error
+Unsupported Model
+Update Cursor
+Update Ghost Text
+Update Required
+Upgrade
+Upgrade to Pro
+Upgrade to use Cloud Agents
+Upload Files
+Uploading snapshot to Cursor...
+URI or URI string to remove from recently opened.
+URL of the SSE-based MCP server
+Usage Pricing (Changeable)
+Usage Pricing Required
+Use AI-powered command classification to intelligently match commands against allowlist patterns and suggest sandbox modes
+Use commit hash
+Use Configured Cursor Cloud Environment
+Use Current Branch
+Use Cursor Browser
+Use development environment
+Use External Browser
+Use full local environment (non-VM running locally)
+Use in Agents Window
+Use Multiple Models
+Use native macOS font anti-aliasing
+Use preview box for terminal cmd-k. If turned off, responses are streamed directly into the shell.
+Use production environment
+Use regular expression
+Use stronger derived contrast colors
+Use themed background colors for inline diffs
+Use Voice
+User Aborted Request
+User MCP Servers
+User Not Found
+Verify Extension Signatures
+Version control system
+View All Changes
+View Automation
+View Details
+View diagram source
+View fullscreen
+View Hooks
+View License
+View plan
+View PR
+Visible row has unloaded bubble data
+Visualize Loaded Handles
+VS Code
+VSCode static command line definition file
+Wait for Text
+Wait for Time
+Waiting for first token
+Waiting for heartbeat
+Warning
+Warning Notifications
+Webhook triggered
+Webview Devtools
+When @-mentioned
+When Agent decides it's relevant based on description
+When enabled, translucent surfaces and vibrancy effects are replaced with opaque backgrounds for improved readability.
+When enabled, uses grayscale antialiasing for thinner, crisper text that matches native macOS rendering.
+When file matches a specified pattern
+When launching Cursor, open Agents Window by default
+When plan content is empty or missing
+When the plan is being generated
+When to display the usage summary at the bottom of the chat pane: automatically when approaching limits, always, or never.
+Where the search should begin in the buffer
+Whether the cell should be revealed into view automatically
+Windows glass title bar
+Windows specific setup. Either an array of commands or a path to a script file relative to this JSON file. Takes precedence over setup-worktree on Windows.
+With Diff Stats (Large)
+With Diff Stats (Medium)
+With Diff Stats (Small)
+With Links
+With Plan
+With Privacy Mode enabled, none of your questions or code will ever be stored or learned from by us or any third-party.
+With Source
+With Unread Indicator
+Work with Cloud Agents from Slack
+Worker Interval
+Workspace connection lost
+Workspace Diagnostics
+Workspace Not at Git Root
+Workspace Not Found
+Worktree Composer
+Worktree no longer available
+WSL Connect Dialog Back
+You are not authorized to access this agent's desktop.
+You\u2019re in control of how your data is used
+You'll be logged out of your Cursor account on this device.
+Your branches
+Your changes will be lost if you don't save them.
+Your personal cloud MCP servers.
+You've hit rate limit for your Pro Plan
+You've hit your 200 Free requests this month
+You've hit your hard limit
+You've hit your rate limit on your current plan
+Zero Agent Exec Stream Start Timeout (ext host timeout)
+Zoom In
+Zoom Out

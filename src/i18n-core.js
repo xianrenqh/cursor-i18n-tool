@@ -1,5 +1,5 @@
 /**
- * 核心汉化逻辑 + Hash 修复 + Mac Gatekeeper 修复
+ * 核心汉化逻辑 + Hash 修复 + Mac Gatekeeper 修复 + 自动翻译补充
  */
 
 const fs = require('fs');
@@ -8,6 +8,18 @@ const crypto = require('crypto');
 const { execSync } = require('child_process');
 const { safeGlobalDict, riskyShortWords } = require('./dict');
 const { PLATFORM } = require('./platform');
+
+// 加载自动翻译缓存
+let autoTranslations = {};
+try {
+    const cacheFile = path.join(__dirname, '..', 'cache', 'auto_translations.json');
+    if (fs.existsSync(cacheFile)) {
+        autoTranslations = JSON.parse(fs.readFileSync(cacheFile, 'utf8'));
+        console.log(`  📦 已加载 ${Object.keys(autoTranslations).length} 条自动翻译缓存`);
+    }
+} catch (e) {
+    console.warn('  ⚠️ 加载自动翻译缓存失败:', e.message);
+}
 
 // 辅助：转义正则特殊字符
 const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
@@ -215,7 +227,7 @@ function translate(paths) {
     let jokeIndex = 0;
     function printJoke() {
         const now = Date.now();
-        if (now - lastJokeTime > 3000) {
+        if (now - lastJokeTime > 6000) {
             if (jokeIndex >= shuffledJokes.length) {
                 shuffledJokes = shuffleArray([...jokes]);
                 jokeIndex = 0;
@@ -248,7 +260,7 @@ function translate(paths) {
     console.log('  🔍 正在处理包含特殊符号的顽固词条...');
     const trickyReplacements = [
         {
-            // 攻克 1：Reset "Don't Ask Again" Dialogs 
+            // 攻克 1：Reset "Don't Ask Again" Dialogs
             // 魔法解析：(?:'|\\'|\\u2019|’|&#39;) 涵盖了前端所有的单引号变体，(?:\\?["']|\\u0022|&quot;) 兼容所有双引号变体
             regex: /Reset\s+(?:\\?["']|\\u201[CD]|\\u0022|&quot;)Don(?:'|\\'|\\u2019|’|&#39;)t\s+Ask\s+Again(?:\\?["']|\\u201[CD]|\\u0022|&quot;)\s+Dialogs/gi,
             zh: '重置“不再询问”弹窗'
@@ -375,6 +387,48 @@ function translate(paths) {
     }
 
     process.stdout.write('\n'); // 收尾换行
+
+    // 6.5. 自动翻译缓存补充：对 UI 属性中的英文文本进行补充翻译
+    const autoTranslateCount = Object.keys(autoTranslations).length;
+    if (autoTranslateCount > 0) {
+        console.log(`\n  🔄 正在应用 ${autoTranslateCount} 条自动翻译缓存...`);
+        
+        // 按长度降序排列，确保长句优先匹配
+        const autoEntries = Object.entries(autoTranslations).sort((a, b) => b[0].length - a[0].length);
+        
+        let replacedCount = 0;
+        
+        // UI 属性列表
+        const uiAttrs = ['label', 'title', 'description', 'placeholder', 'tooltip', 'text', 'children'];
+        
+        for (const [en, zh] of autoEntries) {
+            // 跳过已包含中文的翻译
+            if (/[\u4e00-\u9fa5]/.test(en)) continue;
+            
+            // 跳过过短或过长的文本
+            if (en.length < 3 || en.length > 200) continue;
+            
+            // 构建正则：匹配 UI 属性赋值
+            const escapedEn = escapeRegExp(en);
+            const attrPattern = uiAttrs.join('|');
+            
+            // 匹配: label:"English Text" 或 title:'English Text'
+            const propRegex = new RegExp(`(${attrPattern})\\s*:\\s*(["'\`])(${escapedEn})\\2`, 'g');
+            jsContent = jsContent.replace(propRegex, (match, attr, quote) => {
+                replacedCount++;
+                return `${attr}:${quote}${zh}${quote}`;
+            });
+            
+            // 匹配: >English Text< (HTML 标签内文本)
+            const htmlRegex = new RegExp(`>\\s*(${escapedEn})\\s*<`, 'g');
+            jsContent = jsContent.replace(htmlRegex, (match, text) => {
+                replacedCount++;
+                return `>${zh}<`;
+            });
+        }
+        
+        console.log(`  ✅ 自动翻译补充完成，替换了 ${replacedCount} 处`);
+    }
 
     // 7. 写回
     fs.writeFileSync(mainJsPath, jsContent, 'utf8');
