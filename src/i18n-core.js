@@ -29,11 +29,18 @@ const escapeRegExp = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 // ═══════════════════════════════════════════════
 
 // 安全长句：按长度降序排列，确保长句优先匹配
+// 只保留长度 >= 15 的条目用于全局替换，防止单字词误替换代码字面量
 const safeEntries = Object.entries(safeGlobalDict).sort((a, b) => b[0].length - a[0].length);
-const safePattern = safeEntries.map(([en]) => escapeRegExp(en)).join('|');
+const safeEntriesForRegex = safeEntries.filter(([en]) => en.length >= 15);
+const safePattern = safeEntriesForRegex.map(([en]) => escapeRegExp(en)).join('|');
 
 // 单次大正则：匹配被引号包裹的安全长句
-const safeMegaRegex = new RegExp(`(["'\`])(${safePattern})\\1`, 'g');
+const safeMegaRegex = safePattern ? new RegExp(`(["'\`])(${safePattern})\\1`, 'g') : null;
+
+// 中等长度 UI 文本（5-14 字符，首字母大写，避免匹配代码变量名）
+const mediumEntries = safeEntries.filter(([en]) => en.length >= 5 && en.length < 15 && /^[A-Z]/.test(en));
+const mediumPattern = mediumEntries.map(([en]) => escapeRegExp(en)).join('|');
+const mediumMegaRegex = mediumPattern ? new RegExp(`(["'\`])(${mediumPattern})\\1`, 'g') : null;
 
 // 长句裸文本正则（>=20 字符，不会与代码变量冲突）
 const longEntries = safeEntries.filter(([en]) => en.length >= 20);
@@ -239,11 +246,21 @@ function translate(paths) {
         }
     }
 
-    // 3. 安全长句：单次大正则替换
-    jsContent = jsContent.replace(safeMegaRegex, (match, quote, en) => {
-        printJoke();
-        return `${quote}${safeGlobalDict[en]}${quote}`;
-    });
+    // 3. 安全长句：单次大正则替换（长度 >= 15）
+    if (safeMegaRegex) {
+        jsContent = jsContent.replace(safeMegaRegex, (match, quote, en) => {
+            printJoke();
+            return `${quote}${safeGlobalDict[en]}${quote}`;
+        });
+    }
+
+    // 3.5. 中等长度 UI 文本（5-14 字符，首字母大写，避免代码变量误伤）
+    if (mediumMegaRegex) {
+        jsContent = jsContent.replace(mediumMegaRegex, (match, quote, en) => {
+            printJoke();
+            return `${quote}${safeGlobalDict[en]}${quote}`;
+        });
+    }
 
     // 4. 长句裸文本替换
     if (longMegaRegex) {

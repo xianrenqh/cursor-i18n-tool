@@ -66,9 +66,19 @@
 | Windows x64 | `cursor-i18n-tool-win-x64.exe` | 双击运行即可 |
 | macOS x64 | `cursor-i18n-tool-macos-x64` | Intel 芯片 Mac |
 | macOS ARM | `cursor-i18n-tool-macos-arm64` | M1/M2/M3 芯片 Mac |
-| Linux x64 (deb) | `cursor-i18n-tool_1.0.0_amd64.deb` | Debian/Ubuntu 安装包 |
+| Linux x64 | `cursor-i18n-tool-linux-x64` | 单文件可执行程序（见下方 Linux 用法） |
 
-> 💡 macOS 用户首次运行可能需要：右键 → 打开，或在终端执行 `chmod +x ./cursor-i18n-tool-macos && ./cursor-i18n-tool-macos`
+> 💡 **macOS 用户**：首次运行可能需要右键 → 打开，或在终端执行：
+> ```bash
+> chmod +x ./cursor-i18n-tool-macos-x64 && ./cursor-i18n-tool-macos-x64
+> ```
+>
+> 💡 **Linux 用户**：无需安装，直接赋予执行权限后运行：
+> ```bash
+> chmod +x ./cursor-i18n-tool-linux-x64
+> ./cursor-i18n-tool-linux-x64
+> ```
+> Linux 版本是单文件绿色版，不依赖系统包管理器，下载即可运行。如需 `.deb` 安装包，可在 Linux 环境下执行 `npm run make-deb` 自行构建。
 
 ### 方式二：源码运行（适合开发者 / 想要自定义翻译）
 
